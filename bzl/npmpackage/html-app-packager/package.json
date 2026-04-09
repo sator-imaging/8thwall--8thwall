@@ -13,8 +13,8 @@
     "undici-types": "^6.21.0"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.705.0",
-    "@aws-sdk/client-s3": "^3.705.0",
+    "@aws-sdk/client-dynamodb": "^3.1027.0",
+    "@aws-sdk/client-s3": "^3.1027.0",
     "htmlparser2": "^10.0.0"
   }
 }
