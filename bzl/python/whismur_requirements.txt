@@ -34,7 +34,7 @@ pycodestyle>=2.7.0,<=2.8.0
 google-auth==2.5.0
 cachetools==5.3.3
 pyasn1-modules==0.4.0
-pyasn1==0.6.0
+pyasn1==0.6.4
 rsa==4.9
 six==1.16.0
 headspin>=3.1.0,<=3.2.0
