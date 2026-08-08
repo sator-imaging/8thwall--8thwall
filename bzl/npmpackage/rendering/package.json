@@ -27,7 +27,7 @@
     "image-js": "0.35.4",
     "patch-package": "^8.0.0",
     "three": "^0.170.0",
-    "undici": "^5.23.0",
+    "undici": "^6.27.0",
     "url-parse": "^1.5.10"
   },
   "devDependencies": {
